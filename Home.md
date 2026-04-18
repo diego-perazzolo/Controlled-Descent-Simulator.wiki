@@ -1,6 +1,7 @@
 Welcome to the Controlled-Descent-Simulator wiki!
 
 2026-04-18
+
 This project aims to be a tool for studying the behaviour of different controllers, applied to complex systems, such as Rockets!
 At this early stage there are the bare minimum modules to let it work as a simple simulator; the controller is fixed, its parameters hardcoded, as well as the trajectory. 
 
