@@ -8,7 +8,7 @@ The idea is then to augment the functionalities of the simulation to allow:
 - Custom trajectories
 - Custom rocket models
 - Custom controller models and parameters
- - With its own "design and calibrate" page (!)
+    - With its own "design and calibrate" page (!)
 - More noise related inputs that the user may want to use to perturb the simulation
 - and much more...
 
